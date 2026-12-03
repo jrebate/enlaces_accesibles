@@ -120,11 +120,11 @@
         <legend>Sobre ti</legend>
         <div class="field">
           <label for="nombre">Nombre</label>
-          <input type="text" id="nombre" autocomplete="name" placeholder="Ana Pérez">
+          <input type="text" id="nombre" autocomplete="name" placeholder="Jorge Rebate">
         </div>
         <div class="field">
           <label for="bio">Una frase sobre ti <span class="hint">(opcional)</span></label>
-          <textarea id="bio" aria-describedby="bioAyuda" placeholder="UX Researcher. Escribo sobre investigación con personas."></textarea>
+          <textarea id="bio" aria-describedby="bioAyuda" placeholder="UX Lead. Escribo sobre accesibilidad, IA y UX."></textarea>
           <p class="hint" id="bioAyuda"><span id="bioCuenta">0</span> de 160 caracteres recomendados.</p>
         </div>
         <div class="field">
@@ -138,7 +138,7 @@
         </div>
         <div class="field" id="altField" hidden>
           <label for="alt">Descripción de la foto</label>
-          <input type="text" id="alt" aria-describedby="altAyuda" placeholder="Ana sonriendo, con gafas y camisa azul">
+          <input type="text" id="alt" aria-describedby="altAyuda" placeholder="Jorge sonriendo, mirando a cámara">
           <p class="hint" id="altAyuda">Si la dejas vacía, la foto se marca como decorativa: los lectores de pantalla la saltan, porque tu nombre ya está al lado.</p>
         </div>
       </fieldset>
@@ -227,7 +227,7 @@
       <article class="cz-card"><span class="num">B</span><h3 class="cz-display-md">Netlify Drop</h3><ol><li>Pon el archivo en una carpeta.</li><li>Arrástrala a app.netlify.com/drop.</li><li>Crea la cuenta gratis para que no caduque.</li></ol></article>
       <article class="cz-card"><span class="num">C</span><h3 class="cz-display-md">Cloudflare Pages</h3><ol><li>Crea un proyecto con subida directa.</li><li>Sube la carpeta con el archivo.</li><li>Te da una dirección .pages.dev.</li></ol></article>
     </div>
-    <p class="hint">Después, pega la dirección en la bio de tu red social. ¿Quieres usar tu propio dominio, como anaperez.com? Es lo que más cuesta la primera vez, y es parte de Pro.</p>
+    <p class="hint">Después, pega la dirección en la bio de tu red social. ¿Quieres usar tu propio dominio, como centaurux.es? Es lo que más cuesta la primera vez, y es parte de Pro.</p>
   </section>
 
   <section class="pro" id="pro" aria-labelledby="proTitulo" tabindex="-1">
@@ -627,18 +627,20 @@
   /* ---------- Ejemplo ---------- */
   $("ejemplo").addEventListener("click", function () {
     load({
-      name: "Ana Pérez",
-      bio: "UX Researcher. Escribo sobre investigación con personas y accesibilidad.",
+      name: "Jorge Rebate",
+      bio: "UX Lead en Fundación ONCE. Escribo sobre accesibilidad, IA y UX en CentaurUX. Aprendiendo mientras genero conocimiento y espacios en Layer One Research",
       photo: state.photo, alt: state.alt, theme: state.theme, align: state.align, lang: "es",
       links: [
-        { label: "Mi boletín sobre investigación UX", url: "https://example.com/boletin", note: "Una carta al mes, sin ruido" },
-        { label: "Portfolio de casos", url: "example.com/portfolio", note: "" },
-        { label: "Pincha aquí", url: "https://example.com/charla", note: "" },
-        { label: "Escríbeme", url: "ana@example.com", note: "" }
+        { label: "Newsletter de CentaurUX", url: "https://newscentaurux.substack.com/", note: "Accesibilidad, IA y UX" },
+        { label: "CentaurUX", url: "centaurux.es", note: "" },
+        { label: "Pincha aquí", url: "https://layeroneresearch.com", note: "Comunidad de UX research que investiga cómo cambia el research con la IA" },
+        { label: "LinkedIn", url: "https://www.linkedin.com/in/jrebateserrano/", note: "" },
+        { label: "Bluesky", url: "https://bsky.app/profile/jorgerebate.bsky.social", note: "" },
+        { label: "Escríbeme", url: "jrebateserrano@gmail.com", note: "" }
       ]
     });
     fillForm(); schedule(true); track("enlaces-ejemplo");
-    say("Ejemplo cargado con cuatro enlaces. Uno tiene un aviso a propósito.");
+    say("Ejemplo cargado con seis enlaces. Uno tiene un aviso a propósito.");
   });
 
   /* ---------- Pro ---------- */
